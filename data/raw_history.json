@@ -3,10 +3,10 @@
   "workspace_name": "DRE-P",
   "workspace_id": 4536519,
   "first_entry_start": "2025-06-05T05:15:00+02:00",
-  "last_entry_start": "2026-11-30T15:49:23+00:00",
+  "last_entry_start": "2026-12-01T14:52:10+00:00",
   "last_backfill_at": "2026-05-07T05:36:11.313245",
-  "last_incremental_at": "2026-12-01T16:39:32.560116",
-  "total_entries": 4818,
+  "last_incremental_at": "2026-12-02T22:04:20.146584",
+  "total_entries": 4832,
   "raw_entries": [
     {
       "id": 3965178538,
@@ -108902,6 +108902,340 @@
       "uid": 548836,
       "wid": 4536519,
       "pid": 211755753
+    },
+    {
+      "id": 4638698537,
+      "workspace_id": 4536519,
+      "project_id": 211755804,
+      "task_id": null,
+      "billable": true,
+      "start": "2026-12-01T04:46:03+00:00",
+      "stop": "2026-12-01T05:15:56+00:00",
+      "duration": 1793,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.27565Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 211755804
+    },
+    {
+      "id": 4638713423,
+      "workspace_id": 4536519,
+      "project_id": 216573207,
+      "task_id": 240795202,
+      "billable": true,
+      "start": "2026-12-01T05:15:56+00:00",
+      "stop": "2026-12-01T06:24:16+00:00",
+      "duration": 4100,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.269056Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 216573207,
+      "tid": 240795202
+    },
+    {
+      "id": 4638753020,
+      "workspace_id": 4536519,
+      "project_id": 214646789,
+      "task_id": 244662332,
+      "billable": true,
+      "start": "2026-12-01T06:24:16+00:00",
+      "stop": "2026-12-01T07:05:19+00:00",
+      "duration": 2463,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.262172Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 214646789,
+      "tid": 244662332
+    },
+    {
+      "id": 4638784128,
+      "workspace_id": 4536519,
+      "project_id": 211755734,
+      "task_id": 244662331,
+      "billable": true,
+      "start": "2026-12-01T07:05:19+00:00",
+      "stop": "2026-12-01T08:28:32+00:00",
+      "duration": 4993,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.256317Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 211755734,
+      "tid": 244662331
+    },
+    {
+      "id": 4638876964,
+      "workspace_id": 4536519,
+      "project_id": 214646789,
+      "task_id": 244662332,
+      "billable": true,
+      "start": "2026-12-01T08:28:32+00:00",
+      "stop": "2026-12-01T09:12:33+00:00",
+      "duration": 2641,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.249255Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 214646789,
+      "tid": 244662332
+    },
+    {
+      "id": 4638936742,
+      "workspace_id": 4536519,
+      "project_id": 216573207,
+      "task_id": 242373440,
+      "billable": true,
+      "start": "2026-12-01T09:12:33+00:00",
+      "stop": "2026-12-01T10:00:31+00:00",
+      "duration": 2878,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.243073Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 216573207,
+      "tid": 242373440
+    },
+    {
+      "id": 4639024766,
+      "workspace_id": 4536519,
+      "project_id": 214646789,
+      "task_id": 244662332,
+      "billable": true,
+      "start": "2026-12-01T10:17:42+00:00",
+      "stop": "2026-12-01T10:36:54+00:00",
+      "duration": 1152,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.236743Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 214646789,
+      "tid": 244662332
+    },
+    {
+      "id": 4639048613,
+      "workspace_id": 4536519,
+      "project_id": 216573207,
+      "task_id": 244137923,
+      "billable": true,
+      "start": "2026-12-01T10:36:54+00:00",
+      "stop": "2026-12-01T11:09:50+00:00",
+      "duration": 1976,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.231601Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 216573207,
+      "tid": 244137923
+    },
+    {
+      "id": 4639090071,
+      "workspace_id": 4536519,
+      "project_id": 211755753,
+      "task_id": null,
+      "billable": false,
+      "start": "2026-12-01T11:09:54+00:00",
+      "stop": "2026-12-01T11:47:09+00:00",
+      "duration": 2235,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:25.782827Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 211755753
+    },
+    {
+      "id": 4639134069,
+      "workspace_id": 4536519,
+      "project_id": 211755813,
+      "task_id": 244665279,
+      "billable": true,
+      "start": "2026-12-01T11:47:09+00:00",
+      "stop": "2026-12-01T12:58:01+00:00",
+      "duration": 4252,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.217545Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 211755813,
+      "tid": 244665279
+    },
+    {
+      "id": 4639223908,
+      "workspace_id": 4536519,
+      "project_id": 216573207,
+      "task_id": 244137923,
+      "billable": true,
+      "start": "2026-12-01T12:58:01+00:00",
+      "stop": "2026-12-01T13:29:18+00:00",
+      "duration": 1877,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.21133Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 216573207,
+      "tid": 244137923
+    },
+    {
+      "id": 4639269652,
+      "workspace_id": 4536519,
+      "project_id": 211755813,
+      "task_id": 241919879,
+      "billable": true,
+      "start": "2026-12-01T13:29:18+00:00",
+      "stop": "2026-12-01T14:07:08+00:00",
+      "duration": 2270,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.204554Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 211755813,
+      "tid": 241919879
+    },
+    {
+      "id": 4639332371,
+      "workspace_id": 4536519,
+      "project_id": 214646789,
+      "task_id": 244662332,
+      "billable": true,
+      "start": "2026-12-01T14:07:08+00:00",
+      "stop": "2026-12-01T14:52:10+00:00",
+      "duration": 2702,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.198034Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 214646789,
+      "tid": 244662332
+    },
+    {
+      "id": 4639410461,
+      "workspace_id": 4536519,
+      "project_id": 216573207,
+      "task_id": 244137923,
+      "billable": true,
+      "start": "2026-12-01T14:52:10+00:00",
+      "stop": "2026-12-01T15:12:21+00:00",
+      "duration": 1211,
+      "tags": [
+        "HomeOffice"
+      ],
+      "tag_ids": [
+        18307839
+      ],
+      "duronly": true,
+      "at": "2026-12-02T05:03:23.190889Z",
+      "server_deleted_at": null,
+      "user_id": 548836,
+      "uid": 548836,
+      "wid": 4536519,
+      "pid": 216573207,
+      "tid": 244137923
     }
   ]
 }
